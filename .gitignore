@@ -1,0 +1,36 @@
+# Secrets and keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
+*.token
+
+# Data that could hold personal or patient information
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.xlsx
+*.parquet
+data/
+exports/
+backups/
+phi/
+patient*/
+
+# Logs and local tooling
+*.log
+logs/
+.DS_Store
+.venv/
+venv/
+node_modules/
+__pycache__/
+.idea/
+.vscode/
